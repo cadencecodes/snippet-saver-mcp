@@ -1,0 +1,9 @@
+const numbers = [1, 2, 3, 4, 5];
+
+// Array.map creates a new array by calling a function on every element
+const doubled = numbers.map(num => num * 2);
+console.log(doubled); // [2, 4, 6, 8, 10]
+
+// map passes (element, index, array) to the callback
+const withIndex = numbers.map((num, index) => `${index}: ${num}`);
+console.log(withIndex); // ["0: 1", "1: 2", "2: 3", "3: 4", "4: 5"]

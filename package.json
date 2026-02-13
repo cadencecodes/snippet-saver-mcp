@@ -1,0 +1,14 @@
+{
+  "name": "snippet-saver-mcp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "license": "ISC",
+  "description": "A simple MCP server that saves code snippets to files."
+}
